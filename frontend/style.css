@@ -1,0 +1,21 @@
+:root{--bg:#f4f7f2;--card:#fff;--ink:#1b2a1b;--muted:#5d6b5d;--accent:#2e7d32;--line:#d6e0d3}
+@media (prefers-color-scheme:dark){:root{--bg:#121812;--card:#1b241b;--ink:#e8f0e6;--muted:#9bb09a;--accent:#66bb6a;--line:#2f3d2f}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Gurmukhi",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{padding:1.5rem 1rem .5rem;text-align:center}
+header h1{margin:0}header p{margin:.25rem 0 0;color:var(--muted)}
+main{max-width:720px;margin:0 auto;padding:1rem;display:grid;gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem}
+label{display:block;margin:.9rem 0 .3rem;font-weight:600}
+select,input,textarea{width:100%;padding:.6rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:flex;gap:.5rem;align-items:stretch}.row textarea{flex:1}
+button{padding:.6rem .9rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+button.primary{margin-top:1rem;width:100%;background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
+button:disabled{opacity:.6;cursor:wait}
+#mic.on{background:#c62828;color:#fff}
+#preview{max-width:100%;max-height:220px;margin-top:.5rem;border-radius:8px}
+pre{white-space:pre-wrap;word-wrap:break-word;font:inherit;margin:.5rem 0}
+canvas{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.muted{color:var(--muted);font-size:.9rem}
+#status{min-height:1.4em;color:var(--muted)}
+#status.err{color:#c62828}

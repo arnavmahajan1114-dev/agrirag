@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.26
+pillow>=10.0
+scikit-learn>=1.4
+httpx>=0.27
+pytest>=8.0
+# Optional:
+# torch, torchvision          -> train/train_classifier.py and CNN inference
+# earthengine-api             -> real Sentinel-2 NDVI (set GEE_PROJECT)

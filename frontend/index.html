@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgriRAG – Crop Advisory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌾 AgriRAG</h1>
+    <p>Photo + voice + satellite crop advisory in English, हिन्दी and ਪੰਜਾਬੀ</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label for="lang">Language / भाषा / ਭਾਸ਼ਾ</label>
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+      </select>
+
+      <label for="question">Describe the problem</label>
+      <div class="row">
+        <textarea id="question" rows="3" placeholder="e.g. my wheat leaves have yellow stripes"></textarea>
+        <button id="mic" type="button" title="Speak your question">🎤</button>
+      </div>
+
+      <label for="photo">Leaf photo (optional)</label>
+      <input id="photo" type="file" accept="image/*" capture="environment">
+      <img id="preview" alt="" hidden>
+
+      <label>Field location (optional, for satellite NDVI)</label>
+      <div class="row">
+        <input id="lat" type="number" step="any" placeholder="Latitude">
+        <input id="lon" type="number" step="any" placeholder="Longitude">
+        <button id="geo" type="button">📍 Use my location</button>
+      </div>
+
+      <button id="go" class="primary" type="button">Get advice</button>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <h2>Advice</h2>
+      <pre id="answer"></pre>
+      <button id="speak" type="button">🔊 Read aloud</button>
+
+      <div id="diagBox" hidden>
+        <h3>Photo screening</h3>
+        <p id="diag"></p>
+      </div>
+
+      <div id="ndviBox" hidden>
+        <h3>Field health (NDVI)</h3>
+        <canvas id="chart" width="560" height="200"></canvas>
+        <p id="ndviMeta" class="muted"></p>
+      </div>
+
+      <h3>Sources</h3>
+      <ul id="sources"></ul>
+      <p id="disclaimer" class="muted"></p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

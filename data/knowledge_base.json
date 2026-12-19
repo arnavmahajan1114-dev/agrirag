@@ -1,0 +1,222 @@
+[
+  {
+    "id": "wheat-yellow-rust",
+    "crop": "wheat",
+    "title": "Wheat yellow (stripe) rust",
+    "keywords": [
+      "wheat",
+      "yellow rust",
+      "stripe rust",
+      "yellow stripes",
+      "powder",
+      "गेहूं",
+      "पीला रतुआ",
+      "ਕਣਕ",
+      "ਪੀਲੀ ਕੁੰਗੀ"
+    ],
+    "text_en": "Yellow rust shows as narrow yellow-orange stripes of powdery spores along the veins of wheat leaves. It spreads in cool (10-15 C), humid weather, mostly Jan-Feb in north India. Scout fields regularly, avoid excess nitrogen, and once infection is confirmed spray a recommended triazole fungicide (for example propiconazole) strictly at the label dose. Report heavy outbreaks to your local KVK. Resistant varieties are the best long-term protection.",
+    "text_hi": "पीले रतुआ में गेहूं की पत्तियों की शिराओं के साथ पीली-नारंगी धारियां और पाउडर जैसे बीजाणु दिखते हैं। यह ठंडे (10-15 C) और नम मौसम में फैलता है। खेत की नियमित निगरानी करें, नाइट्रोजन अधिक न दें, और रोग की पुष्टि होने पर अनुशंसित फफूंदनाशक (जैसे प्रोपिकोनाज़ोल) लेबल पर लिखी मात्रा के अनुसार ही छिड़कें। गंभीर प्रकोप की सूचना अपने कृषि विज्ञान केंद्र (KVK) को दें। प्रतिरोधी किस्में सबसे अच्छा बचाव हैं।",
+    "text_pa": "ਪੀਲੀ ਕੁੰਗੀ ਵਿੱਚ ਕਣਕ ਦੇ ਪੱਤਿਆਂ ਦੀਆਂ ਨਾੜੀਆਂ ਦੇ ਨਾਲ ਪੀਲੀਆਂ-ਸੰਤਰੀ ਧਾਰੀਆਂ ਅਤੇ ਪਾਊਡਰ ਵਰਗੇ ਬੀਜਾਣੂ ਦਿਸਦੇ ਹਨ। ਇਹ ਠੰਢੇ (10-15 C) ਅਤੇ ਨਮੀ ਵਾਲੇ ਮੌਸਮ ਵਿੱਚ ਫੈਲਦੀ ਹੈ। ਖੇਤ ਦੀ ਨਿਯਮਿਤ ਨਿਗਰਾਨੀ ਕਰੋ, ਨਾਈਟ੍ਰੋਜਨ ਜ਼ਿਆਦਾ ਨਾ ਪਾਓ, ਅਤੇ ਬਿਮਾਰੀ ਦੀ ਪੁਸ਼ਟੀ ਹੋਣ 'ਤੇ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਉੱਲੀਨਾਸ਼ਕ (ਜਿਵੇਂ ਪ੍ਰੋਪੀਕੋਨਾਜ਼ੋਲ) ਲੇਬਲ ਅਨੁਸਾਰ ਹੀ ਛਿੜਕੋ। ਗੰਭੀਰ ਹਮਲੇ ਦੀ ਸੂਚਨਾ ਆਪਣੇ ਕਿਸਾਨ ਵਿਗਿਆਨ ਕੇਂਦਰ (KVK) ਨੂੰ ਦਿਓ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "wheat-yellowing-nutrient",
+    "crop": "wheat",
+    "title": "Wheat leaf yellowing from nutrient deficiency or waterlogging",
+    "keywords": [
+      "wheat",
+      "yellow leaves",
+      "yellowing",
+      "pale",
+      "chlorosis",
+      "nitrogen",
+      "urea",
+      "iron",
+      "sulphur",
+      "waterlogging",
+      "पीली पत्तियां",
+      "पीलापन",
+      "ਪੀਲੇ ਪੱਤੇ",
+      "ਪੀਲਾਪਨ"
+    ],
+    "text_en": "Uniform pale-yellow colour starting on older, lower leaves usually points to nitrogen deficiency; yellowing of the youngest leaves points to iron or sulphur deficiency. Waterlogged or compacted soil causes similar yellowing. Check drainage first, then apply nitrogen (urea) as top-dressing after irrigation at the dose recommended from a soil test or your state university schedule. Yellow stripes that carry powdery spores are rust, not a nutrient problem.",
+    "text_hi": "सबसे पहले पुरानी, निचली पत्तियों से शुरू होने वाला एक-सा हल्का पीलापन आमतौर पर नाइट्रोजन की कमी दर्शाता है; सबसे नई पत्तियों का पीलापन लोहे या सल्फर की कमी बताता है। जलभराव या कठोर मिट्टी से भी ऐसा पीलापन होता है। पहले जल निकास जांचें, फिर मिट्टी जांच या विश्वविद्यालय की सिफारिश के अनुसार सिंचाई के बाद यूरिया की टॉप-ड्रेसिंग करें। पाउडर वाली पीली धारियां रतुआ हैं, पोषक तत्व की समस्या नहीं।",
+    "text_pa": "ਪੁਰਾਣੇ, ਹੇਠਲੇ ਪੱਤਿਆਂ ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲਾ ਇੱਕਸਾਰ ਹਲਕਾ ਪੀਲਾਪਨ ਆਮ ਤੌਰ 'ਤੇ ਨਾਈਟ੍ਰੋਜਨ ਦੀ ਘਾਟ ਦਰਸਾਉਂਦਾ ਹੈ; ਸਭ ਤੋਂ ਨਵੇਂ ਪੱਤਿਆਂ ਦਾ ਪੀਲਾਪਨ ਲੋਹੇ ਜਾਂ ਸਲਫਰ ਦੀ ਘਾਟ ਦੱਸਦਾ ਹੈ। ਪਾਣੀ ਖੜ੍ਹਨ ਜਾਂ ਸਖ਼ਤ ਮਿੱਟੀ ਨਾਲ ਵੀ ਅਜਿਹਾ ਪੀਲਾਪਨ ਹੁੰਦਾ ਹੈ। ਪਹਿਲਾਂ ਪਾਣੀ ਦੇ ਨਿਕਾਸ ਦੀ ਜਾਂਚ ਕਰੋ, ਫਿਰ ਮਿੱਟੀ ਦੀ ਜਾਂਚ ਜਾਂ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਅਨੁਸਾਰ ਸਿੰਚਾਈ ਮਗਰੋਂ ਯੂਰੀਆ ਪਾਓ। ਪਾਊਡਰ ਵਾਲੀਆਂ ਪੀਲੀਆਂ ਧਾਰੀਆਂ ਕੁੰਗੀ ਹਨ, ਖੁਰਾਕੀ ਤੱਤਾਂ ਦੀ ਸਮੱਸਿਆ ਨਹੀਂ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "wheat-leaf-blight",
+    "crop": "wheat",
+    "title": "Wheat leaf blight and brown spots",
+    "keywords": [
+      "wheat",
+      "brown spots",
+      "blight",
+      "leaf blight",
+      "spot blotch",
+      "necrosis",
+      "brown rust",
+      "dry patches",
+      "भूरे धब्बे",
+      "झुलसा",
+      "ਭੂਰੇ ਧੱਬੇ",
+      "ਝੁਲਸ"
+    ],
+    "text_en": "Oval brown spots that merge into dry, scorched patches indicate leaf blight or spot blotch, favoured by warm humid weather. Use certified, treated seed, rotate crops, avoid dense sowing and late irrigation, and remove crop residue. If spread reaches the upper leaves, spray a recommended fungicide at the label dose after confirming with your KVK. Small orange-brown pustules that rub off as powder are brown rust and are managed similarly.",
+    "text_hi": "अंडाकार भूरे धब्बे जो मिलकर सूखे, झुलसे हिस्से बना देते हैं, पत्ती झुलसा या स्पॉट ब्लॉच के लक्षण हैं; यह गर्म और नम मौसम में बढ़ता है। प्रमाणित व उपचारित बीज लें, फसल चक्र अपनाएं, घनी बुवाई और देर से सिंचाई से बचें, और फसल अवशेष हटाएं। यदि रोग ऊपरी पत्तियों तक पहुंचे तो KVK से पुष्टि कर अनुशंसित फफूंदनाशक लेबल की मात्रा में छिड़कें।",
+    "text_pa": "ਅੰਡਾਕਾਰ ਭੂਰੇ ਧੱਬੇ ਜੋ ਮਿਲ ਕੇ ਸੁੱਕੇ, ਝੁਲਸੇ ਹਿੱਸੇ ਬਣਾ ਦਿੰਦੇ ਹਨ, ਪੱਤਾ ਝੁਲਸ ਰੋਗ ਦੇ ਲੱਛਣ ਹਨ; ਇਹ ਗਰਮ ਅਤੇ ਨਮੀ ਵਾਲੇ ਮੌਸਮ ਵਿੱਚ ਵਧਦਾ ਹੈ। ਸਰਟੀਫਾਈਡ ਅਤੇ ਸੋਧਿਆ ਬੀਜ ਵਰਤੋ, ਫਸਲੀ ਚੱਕਰ ਅਪਣਾਓ, ਸੰਘਣੀ ਬਿਜਾਈ ਅਤੇ ਦੇਰ ਨਾਲ ਸਿੰਚਾਈ ਤੋਂ ਬਚੋ, ਅਤੇ ਫਸਲ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਹਟਾਓ। ਜੇ ਰੋਗ ਉੱਪਰਲੇ ਪੱਤਿਆਂ ਤੱਕ ਪਹੁੰਚੇ ਤਾਂ KVK ਤੋਂ ਪੁਸ਼ਟੀ ਕਰਕੇ ਸਿਫ਼ਾਰਸ਼ੀ ਉੱਲੀਨਾਸ਼ਕ ਲੇਬਲ ਅਨੁਸਾਰ ਛਿੜਕੋ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "rice-blast",
+    "crop": "rice",
+    "title": "Rice blast",
+    "keywords": [
+      "rice",
+      "paddy",
+      "blast",
+      "diamond spots",
+      "grey centre",
+      "neck blast",
+      "धान",
+      "झोंका",
+      "ਝੋਨਾ",
+      "ਝੋਕਾ"
+    ],
+    "text_en": "Rice blast causes diamond or eye-shaped spots with grey centres and brown margins on leaves, and can break the neck of the panicle. It is worsened by excess nitrogen, dense planting and cool nights with heavy dew. Use balanced fertiliser (split nitrogen), resistant varieties and treated seed. If symptoms are spreading, spray a recommended fungicide such as tricyclazole strictly as per label and local advisory.",
+    "text_hi": "धान के झोंका रोग में पत्तियों पर हीरे या आंख के आकार के धब्बे बनते हैं जिनका केंद्र धूसर और किनारे भूरे होते हैं; यह बाली की गर्दन भी तोड़ सकता है। अधिक नाइट्रोजन, घनी रोपाई और ओस वाली ठंडी रातों में यह बढ़ता है। संतुलित खाद (नाइट्रोजन किश्तों में), प्रतिरोधी किस्में और उपचारित बीज अपनाएं। रोग फैल रहा हो तो ट्राइसाइक्लाज़ोल जैसे अनुशंसित फफूंदनाशक का छिड़काव लेबल व स्थानीय सलाह के अनुसार करें।",
+    "text_pa": "ਝੋਨੇ ਦੇ ਝੋਕਾ ਰੋਗ ਵਿੱਚ ਪੱਤਿਆਂ 'ਤੇ ਹੀਰੇ ਜਾਂ ਅੱਖ ਦੇ ਆਕਾਰ ਦੇ ਧੱਬੇ ਬਣਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਕੇਂਦਰ ਸਲੇਟੀ ਅਤੇ ਕਿਨਾਰੇ ਭੂਰੇ ਹੁੰਦੇ ਹਨ; ਇਹ ਬੱਲੀ ਦੀ ਗਰਦਨ ਵੀ ਤੋੜ ਸਕਦਾ ਹੈ। ਜ਼ਿਆਦਾ ਨਾਈਟ੍ਰੋਜਨ, ਸੰਘਣੀ ਲੁਆਈ ਅਤੇ ਤ੍ਰੇਲ ਵਾਲੀਆਂ ਠੰਢੀਆਂ ਰਾਤਾਂ ਵਿੱਚ ਇਹ ਵਧਦਾ ਹੈ। ਸੰਤੁਲਿਤ ਖਾਦ (ਨਾਈਟ੍ਰੋਜਨ ਕਿਸ਼ਤਾਂ ਵਿੱਚ), ਰੋਧਕ ਕਿਸਮਾਂ ਅਤੇ ਸੋਧਿਆ ਬੀਜ ਵਰਤੋ। ਰੋਗ ਫੈਲ ਰਿਹਾ ਹੋਵੇ ਤਾਂ ਟ੍ਰਾਈਸਾਈਕਲਾਜ਼ੋਲ ਵਰਗੀ ਸਿਫ਼ਾਰਸ਼ੀ ਉੱਲੀਨਾਸ਼ਕ ਲੇਬਲ ਅਤੇ ਸਥਾਨਕ ਸਲਾਹ ਅਨੁਸਾਰ ਛਿੜਕੋ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "rice-bacterial-blight",
+    "crop": "rice",
+    "title": "Rice bacterial leaf blight",
+    "keywords": [
+      "rice",
+      "paddy",
+      "bacterial blight",
+      "yellow streaks",
+      "wilting",
+      "leaf tips drying",
+      "धान",
+      "जीवाणु झुलसा",
+      "ਝੋਨਾ",
+      "ਜੀਵਾਣੂ ਝੁਲਸ"
+    ],
+    "text_en": "Bacterial leaf blight starts as water-soaked yellow streaks from the leaf tips and edges that turn straw-coloured and dry. It spreads through irrigation water and storms. Avoid excess nitrogen, drain the field for a few days, keep bunds weed-free and use resistant varieties and healthy seed. Follow the locally recommended bactericide schedule and do not use random antibiotic or copper mixes without advice from your KVK.",
+    "text_hi": "जीवाणु झुलसा में पत्ती की नोक और किनारों से पानी जैसे पीले धारीदार निशान शुरू होकर भूसे जैसे सूख जाते हैं। यह सिंचाई के पानी और आंधी-बारिश से फैलता है। अधिक नाइट्रोजन से बचें, कुछ दिन खेत से पानी निकालें, मेड़ें खरपतवार-मुक्त रखें और प्रतिरोधी किस्में व स्वस्थ बीज लें। KVK की सलाह के बिना मनमाने रसायन न मिलाएं।",
+    "text_pa": "ਜੀਵਾਣੂ ਝੁਲਸ ਵਿੱਚ ਪੱਤੇ ਦੀ ਨੋਕ ਅਤੇ ਕਿਨਾਰਿਆਂ ਤੋਂ ਪਾਣੀ ਵਰਗੀਆਂ ਪੀਲੀਆਂ ਧਾਰੀਆਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਤੂੜੀ ਵਰਗੀਆਂ ਸੁੱਕ ਜਾਂਦੀਆਂ ਹਨ। ਇਹ ਸਿੰਚਾਈ ਦੇ ਪਾਣੀ ਅਤੇ ਹਨੇਰੀ-ਮੀਂਹ ਨਾਲ ਫੈਲਦਾ ਹੈ। ਜ਼ਿਆਦਾ ਨਾਈਟ੍ਰੋਜਨ ਤੋਂ ਬਚੋ, ਕੁਝ ਦਿਨ ਖੇਤ ਵਿੱਚੋਂ ਪਾਣੀ ਕੱਢੋ, ਵੱਟਾਂ ਨਦੀਨ-ਮੁਕਤ ਰੱਖੋ ਅਤੇ ਰੋਧਕ ਕਿਸਮਾਂ ਤੇ ਸਿਹਤਮੰਦ ਬੀਜ ਵਰਤੋ। KVK ਦੀ ਸਲਾਹ ਤੋਂ ਬਿਨਾਂ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਦਵਾਈਆਂ ਨਾ ਮਿਲਾਓ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "cotton-pink-bollworm",
+    "crop": "cotton",
+    "title": "Cotton pink bollworm",
+    "keywords": [
+      "cotton",
+      "pink bollworm",
+      "boll",
+      "rosette flower",
+      "bollworm",
+      "kapas",
+      "कपास",
+      "गुलाबी सुंडी",
+      "ਕਪਾਹ",
+      "ਗੁਲਾਬੀ ਸੁੰਡੀ"
+    ],
+    "text_en": "Pink bollworm larvae feed inside flowers and bolls, causing rosetted flowers, damaged seeds and stained lint. Sow on time with recommended varieties, install pheromone traps to monitor moths, remove and destroy crop residue and avoid keeping stalks near the house or field. Spray only when the monitored threshold is crossed, using products recommended by your state agriculture university.",
+    "text_hi": "गुलाबी सुंडी की इल्लियां फूलों और टिंडों के अंदर खाती हैं, जिससे फूल रोज़ेट जैसे हो जाते हैं, बीज खराब और रुई दागदार होती है। समय पर बुवाई करें, अनुशंसित किस्में लगाएं, पतंगों की निगरानी के लिए फेरोमोन ट्रैप लगाएं, और फसल अवशेष नष्ट करें। छिड़काव तभी करें जब निगरानी में आर्थिक सीमा पार हो, और केवल राज्य कृषि विश्वविद्यालय द्वारा अनुशंसित दवाएं लें।",
+    "text_pa": "ਗੁਲਾਬੀ ਸੁੰਡੀ ਦੇ ਲਾਰਵੇ ਫੁੱਲਾਂ ਅਤੇ ਟੀਂਡਿਆਂ ਦੇ ਅੰਦਰ ਖਾਂਦੀਆਂ ਹਨ, ਜਿਸ ਨਾਲ ਫੁੱਲ ਗੁਲਾਬ ਵਰਗੇ ਹੋ ਜਾਂਦੇ ਹਨ, ਬੀਜ ਖਰਾਬ ਅਤੇ ਰੂੰ ਦਾਗ਼ੀ ਹੁੰਦੀ ਹੈ। ਸਮੇਂ ਸਿਰ ਬਿਜਾਈ ਕਰੋ, ਸਿਫ਼ਾਰਸ਼ੀ ਕਿਸਮਾਂ ਲਗਾਓ, ਪਤੰਗਿਆਂ ਦੀ ਨਿਗਰਾਨੀ ਲਈ ਫੇਰੋਮੋਨ ਟ੍ਰੈਪ ਲਗਾਓ, ਅਤੇ ਫਸਲ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਨਸ਼ਟ ਕਰੋ। ਛਿੜਕਾਅ ਤਾਂ ਹੀ ਕਰੋ ਜਦੋਂ ਨਿਗਰਾਨੀ ਵਿੱਚ ਆਰਥਿਕ ਸੀਮਾ ਪਾਰ ਹੋਵੇ, ਅਤੇ ਸਿਰਫ਼ ਰਾਜ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ੀ ਦਵਾਈਆਂ ਵਰਤੋ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "cotton-leaf-curl",
+    "crop": "cotton",
+    "title": "Cotton leaf curl virus and whitefly",
+    "keywords": [
+      "cotton",
+      "leaf curl",
+      "curling leaves",
+      "whitefly",
+      "virus",
+      "thick veins",
+      "कपास",
+      "पत्ता मरोड़",
+      "ਕਪਾਹ",
+      "ਪੱਤਾ ਮਰੋੜ"
+    ],
+    "text_en": "Upward or downward curling of cotton leaves with thickened dark veins and stunted plants is typical of leaf curl virus, spread by whitefly. Remove infected young plants early, control weeds and alternate hosts, avoid excess nitrogen, and scout the underside of leaves for whitefly. Use whitefly management products only as recommended by your state agriculture university and rotate modes of action as advised.",
+    "text_hi": "कपास की पत्तियों का ऊपर या नीचे की ओर मुड़ना, मोटी गहरी शिराएं और पौधों का बौनापन पत्ता मरोड़ विषाणु के लक्षण हैं, जिसे सफेद मक्खी फैलाती है। संक्रमित छोटे पौधे जल्दी उखाड़ दें, खरपतवार और वैकल्पिक पौधे नियंत्रित करें, अधिक नाइट्रोजन से बचें, और पत्तियों के नीचे सफेद मक्खी की निगरानी करें। सफेद मक्खी की दवाएं केवल राज्य कृषि विश्वविद्यालय की सलाह से और बदल-बदल कर प्रयोग करें।",
+    "text_pa": "ਕਪਾਹ ਦੇ ਪੱਤਿਆਂ ਦਾ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਵੱਲ ਮੁੜਨਾ, ਮੋਟੀਆਂ ਗੂੜ੍ਹੀਆਂ ਨਾੜੀਆਂ ਅਤੇ ਬੂਟਿਆਂ ਦਾ ਬੌਣਾਪਣ ਪੱਤਾ ਮਰੋੜ ਵਿਸ਼ਾਣੂ ਦੇ ਲੱਛਣ ਹਨ, ਜਿਸਨੂੰ ਚਿੱਟੀ ਮੱਖੀ ਫੈਲਾਉਂਦੀ ਹੈ। ਸੰਕਰਮਿਤ ਛੋਟੇ ਬੂਟੇ ਜਲਦੀ ਪੁੱਟ ਦਿਓ, ਨਦੀਨ ਕਾਬੂ ਕਰੋ, ਜ਼ਿਆਦਾ ਨਾਈਟ੍ਰੋਜਨ ਤੋਂ ਬਚੋ, ਅਤੇ ਪੱਤਿਆਂ ਦੇ ਹੇਠਾਂ ਚਿੱਟੀ ਮੱਖੀ ਦੀ ਨਿਗਰਾਨੀ ਕਰੋ। ਚਿੱਟੀ ਮੱਖੀ ਦੀਆਂ ਦਵਾਈਆਂ ਸਿਰਫ਼ ਰਾਜ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਲਾਹ ਨਾਲ ਅਤੇ ਬਦਲ-ਬਦਲ ਕੇ ਵਰਤੋ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "potato-late-blight",
+    "crop": "potato",
+    "title": "Potato and tomato late blight",
+    "keywords": [
+      "potato",
+      "tomato",
+      "late blight",
+      "water soaked",
+      "dark lesions",
+      "white mould",
+      "आलू",
+      "टमाटर",
+      "पछेती झुलसा",
+      "ਆਲੂ",
+      "ਪਛੇਤਾ ਝੁਲਸ"
+    ],
+    "text_en": "Late blight shows as dark, water-soaked lesions on leaves and stems, often with white mould on the underside in cool, wet, foggy weather. It can destroy a field within days. Use healthy seed tubers, earth up well, avoid overhead irrigation in the evening, and apply protective fungicide such as mancozeb before the disease appears when weather is favourable, switching to a systemic mix only as per local advisory. Destroy infected plants and haulms.",
+    "text_hi": "पछेती झुलसा में पत्तियों और तनों पर गहरे, पानी जैसे धब्बे बनते हैं, और ठंडे, नम, कोहरे वाले मौसम में पत्ती के नीचे सफेद फफूंद दिखती है। यह कुछ दिनों में खेत नष्ट कर सकता है। स्वस्थ बीज कंद लें, मिट्टी अच्छी चढ़ाएं, शाम को ऊपर से सिंचाई से बचें, और अनुकूल मौसम में रोग आने से पहले मैन्कोज़ेब जैसे सुरक्षात्मक फफूंदनाशक का छिड़काव करें। संक्रमित पौधे और बेलें नष्ट कर दें।",
+    "text_pa": "ਪਛੇਤੇ ਝੁਲਸ ਵਿੱਚ ਪੱਤਿਆਂ ਅਤੇ ਤਣਿਆਂ 'ਤੇ ਗੂੜ੍ਹੇ, ਪਾਣੀ ਵਰਗੇ ਧੱਬੇ ਬਣਦੇ ਹਨ, ਅਤੇ ਠੰਢੇ, ਨਮੀ ਵਾਲੇ, ਧੁੰਦ ਵਾਲੇ ਮੌਸਮ ਵਿੱਚ ਪੱਤੇ ਦੇ ਹੇਠਾਂ ਚਿੱਟੀ ਉੱਲੀ ਦਿਸਦੀ ਹੈ। ਇਹ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ ਖੇਤ ਤਬਾਹ ਕਰ ਸਕਦਾ ਹੈ। ਸਿਹਤਮੰਦ ਬੀਜ ਕੰਦ ਲਓ, ਮਿੱਟੀ ਚੰਗੀ ਚੜ੍ਹਾਓ, ਸ਼ਾਮ ਨੂੰ ਉੱਪਰੋਂ ਸਿੰਚਾਈ ਤੋਂ ਬਚੋ, ਅਤੇ ਅਨੁਕੂਲ ਮੌਸਮ ਵਿੱਚ ਰੋਗ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਮੈਂਕੋਜ਼ੇਬ ਵਰਗੀ ਸੁਰੱਖਿਆਤਮਕ ਉੱਲੀਨਾਸ਼ਕ ਛਿੜਕੋ। ਸੰਕਰਮਿਤ ਬੂਟੇ ਨਸ਼ਟ ਕਰ ਦਿਓ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "maize-fall-armyworm",
+    "crop": "maize",
+    "title": "Maize fall armyworm",
+    "keywords": [
+      "maize",
+      "corn",
+      "fall armyworm",
+      "ragged holes",
+      "whorl",
+      "frass",
+      "makka",
+      "मक्का",
+      "फॉल आर्मीवर्म",
+      "ਮੱਕੀ",
+      "ਫਾਲ ਆਰਮੀਵਰਮ"
+    ],
+    "text_en": "Fall armyworm leaves ragged windowed holes in young leaves and sawdust-like frass in the whorl. Scout early, crush egg masses and young larvae by hand in small fields, and use neem-based or biological products at the early whorl stage. If damage crosses the threshold, use only insecticides recommended by your state university, directing the spray into the whorl and following label safety instructions.",
+    "text_hi": "फॉल आर्मीवर्म नई पत्तियों में अनियमित छेद और गोभ में बुरादे जैसा मल छोड़ता है। जल्दी निगरानी करें, छोटे खेतों में अंडे और छोटी इल्लियां हाथ से नष्ट करें, और शुरुआती अवस्था में नीम-आधारित या जैविक उत्पाद इस्तेमाल करें। नुकसान सीमा पार करे तो केवल राज्य विश्वविद्यालय द्वारा अनुशंसित कीटनाशक गोभ में छिड़कें और लेबल की सुरक्षा हिदायतें मानें।",
+    "text_pa": "ਫਾਲ ਆਰਮੀਵਰਮ ਨਵੇਂ ਪੱਤਿਆਂ ਵਿੱਚ ਬੇਢੰਗੇ ਛੇਕ ਅਤੇ ਗੋਭ ਵਿੱਚ ਬੂਰੇ ਵਰਗਾ ਮਲ ਛੱਡਦਾ ਹੈ। ਜਲਦੀ ਨਿਗਰਾਨੀ ਕਰੋ, ਛੋਟੇ ਖੇਤਾਂ ਵਿੱਚ ਆਂਡੇ ਅਤੇ ਛੋਟੀਆਂ ਸੁੰਡੀਆਂ ਹੱਥ ਨਾਲ ਨਸ਼ਟ ਕਰੋ, ਅਤੇ ਸ਼ੁਰੂਆਤੀ ਅਵਸਥਾ ਵਿੱਚ ਨਿੰਮ-ਆਧਾਰਿਤ ਜਾਂ ਜੈਵਿਕ ਉਤਪਾਦ ਵਰਤੋ। ਨੁਕਸਾਨ ਸੀਮਾ ਪਾਰ ਕਰੇ ਤਾਂ ਸਿਰਫ਼ ਰਾਜ ਯੂਨੀਵਰਸਿਟੀ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ੀ ਦਵਾਈਆਂ ਗੋਭ ਵਿੱਚ ਛਿੜਕੋ ਅਤੇ ਲੇਬਲ ਦੀਆਂ ਸੁਰੱਖਿਆ ਹਦਾਇਤਾਂ ਮੰਨੋ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  },
+  {
+    "id": "field-low-ndvi",
+    "crop": "general",
+    "title": "Low or falling field NDVI (vegetation stress)",
+    "keywords": [
+      "ndvi",
+      "satellite",
+      "field health",
+      "vegetation index",
+      "stress",
+      "low ndvi",
+      "falling ndvi",
+      "poor growth",
+      "sentinel",
+      "एनडीवीआई",
+      "खेत की सेहत",
+      "ਐਨਡੀਵੀਆਈ",
+      "ਖੇਤ ਦੀ ਸਿਹਤ"
+    ],
+    "text_en": "A low or falling NDVI means the crop canopy is thinner or less healthy than expected for its stage. Walk the low-NDVI zones: check irrigation uniformity, waterlogging, nutrient deficiency, salinity, weeds and pest or disease patches. Compare with a neighbouring field of the same crop and sowing date before acting, because NDVI also drops naturally at maturity and after harvest. Use it to decide where to scout first, not as a diagnosis on its own.",
+    "text_hi": "कम या गिरता NDVI बताता है कि फसल की छतरी अपनी अवस्था के हिसाब से कमजोर या पतली है। कम-NDVI वाले हिस्सों में जाकर सिंचाई की एकरूपता, जलभराव, पोषक तत्वों की कमी, लवणता, खरपतवार और कीट-रोग के धब्बे जांचें। कार्रवाई से पहले उसी फसल और बुवाई तिथि वाले पड़ोसी खेत से तुलना करें, क्योंकि पकने और कटाई के बाद NDVI स्वाभाविक रूप से घटता है। इसे यह तय करने के लिए इस्तेमाल करें कि पहले कहां जांच करनी है, अकेले निदान के रूप में नहीं।",
+    "text_pa": "ਘੱਟ ਜਾਂ ਡਿੱਗਦਾ NDVI ਦੱਸਦਾ ਹੈ ਕਿ ਫਸਲ ਦੀ ਛੱਤਰੀ ਆਪਣੀ ਅਵਸਥਾ ਮੁਤਾਬਕ ਕਮਜ਼ੋਰ ਜਾਂ ਪਤਲੀ ਹੈ। ਘੱਟ-NDVI ਵਾਲੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਜਾ ਕੇ ਸਿੰਚਾਈ ਦੀ ਇਕਸਾਰਤਾ, ਪਾਣੀ ਖੜ੍ਹਨਾ, ਖੁਰਾਕੀ ਤੱਤਾਂ ਦੀ ਘਾਟ, ਖਾਰਾਪਣ, ਨਦੀਨ ਅਤੇ ਕੀੜੇ-ਬਿਮਾਰੀ ਦੇ ਧੱਬੇ ਜਾਂਚੋ। ਕਾਰਵਾਈ ਤੋਂ ਪਹਿਲਾਂ ਉਸੇ ਫਸਲ ਅਤੇ ਬਿਜਾਈ ਮਿਤੀ ਵਾਲੇ ਗੁਆਂਢੀ ਖੇਤ ਨਾਲ ਤੁਲਨਾ ਕਰੋ, ਕਿਉਂਕਿ ਪੱਕਣ ਅਤੇ ਵਾਢੀ ਮਗਰੋਂ NDVI ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਘਟਦਾ ਹੈ। ਇਸਨੂੰ ਇਹ ਤੈਅ ਕਰਨ ਲਈ ਵਰਤੋ ਕਿ ਪਹਿਲਾਂ ਕਿੱਥੇ ਜਾਂਚ ਕਰਨੀ ਹੈ, ਇਕੱਲੇ ਨਿਦਾਨ ਵਜੋਂ ਨਹੀਂ।",
+    "source": "General agronomy summary - verify doses/products with PAU/ICAR advisories or your local KVK"
+  }
+]

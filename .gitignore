@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+models/*.pt
+data/plant_images/
+.pytest_cache/
