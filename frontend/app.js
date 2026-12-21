@@ -145,11 +145,49 @@
   }
 
   // ---- text to speech ----
-  $("speak").addEventListener("click", () => {
-    if (!("speechSynthesis" in window)) return setStatus("Read-aloud not supported here.", true);
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance($("answer").textContent);
-    u.lang = SPEECH_LANG[$("lang").value];
-    speechSynthesis.speak(u);
+  // Use a browser voice when the device has one for the language; otherwise
+  // (common for Punjabi) fall back to server-generated audio from /api/tts.
+  const hasVoice = (code) =>
+    "speechSynthesis" in window &&
+    speechSynthesis.getVoices().some((v) => v.lang.toLowerCase().startsWith(code));
+
+  let audioEl = null;
+  function stopSpeech() {
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
+    if (audioEl) { audioEl.pause(); audioEl = null; }
+  }
+
+  $("speak").addEventListener("click", async () => {
+    const lang = $("lang").value;
+    const text = $("answer").textContent;
+    if (!text) return;
+    stopSpeech();
+    if (hasVoice(lang)) {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = SPEECH_LANG[lang];
+      speechSynthesis.speak(u);
+      return;
+    }
+    $("speak").disabled = true;
+    setStatus("Preparing audio…");
+    try {
+      const res = await fetch("/api/tts", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text: text.slice(0, 3000), language: lang }),
+      });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.detail || "Audio is unavailable right now.");
+      }
+      const url = URL.createObjectURL(await res.blob());
+      audioEl = new Audio(url);
+      audioEl.onended = () => URL.revokeObjectURL(url);
+      await audioEl.play();
+      setStatus("");
+    } catch (err) {
+      setStatus(err.message || "Could not play audio.", true);
+    } finally {
+      $("speak").disabled = false;
+    }
   });
 })();

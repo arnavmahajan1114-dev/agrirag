@@ -9,10 +9,11 @@ import binascii
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import advisor, llm, ndvi as ndvi_mod
+from . import advisor, llm, ndvi as ndvi_mod, tts
 
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 FRONTEND = Path(__file__).resolve().parent.parent / "frontend"
@@ -27,6 +28,11 @@ class AdviseRequest(BaseModel):
     lat: float | None = Field(None, ge=-90, le=90)
     lon: float | None = Field(None, ge=-180, le=180)
     image_base64: str | None = None
+
+
+class TTSRequest(BaseModel):
+    text: str = Field(..., min_length=1, max_length=3000)
+    language: str = Field("en", pattern="^(en|hi|pa)$")
 
 
 @app.get("/api/health")
@@ -61,6 +67,18 @@ def advise(req: AdviseRequest):
         return advisor.advise(req.question, req.language, image_bytes, req.lat, req.lon)
     except ValueError as exc:  # unreadable image
         raise HTTPException(400, str(exc))
+
+
+@app.post("/api/tts")
+def speak(req: TTSRequest):
+    """MP3 speech for the answer; used when the browser has no voice for the language (e.g. Punjabi)."""
+    try:
+        audio = tts.synthesize(req.text, req.language)
+    except ImportError:
+        raise HTTPException(503, "Text-to-speech is not installed on the server (pip install gTTS)")
+    except Exception:
+        raise HTTPException(502, "Text-to-speech service is unavailable right now")
+    return Response(content=audio, media_type="audio/mpeg")
 
 
 # Must be last so it does not shadow /api routes.
